@@ -64,6 +64,7 @@ You can add as many chat channels as you like, each with its own message types. 
 
 - Chat messages use the player's name and skin as the webhook name and avatar. Several messages from the same player in a row are combined into one Discord message.
 - Events (joins, deaths, advancements, commands, starts and stops) are sent as small embeds.
+- Embeds and other system messages use MC Linker's name and avatar from your server, so a [customized](./customization.md) nickname and avatar show up here too. Chat messages from a player without a resolvable skin also use that avatar.
 - Mentions like `@name` written in Minecraft are turned into the matching Discord mention, but nobody gets pinged.
 
 **Discord → Minecraft**
